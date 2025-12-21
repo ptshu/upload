@@ -1,3 +1,8 @@
+
+Clash for Android最新版本
+
+https://dl.clashforandroid.org/releases/latest/
+
 Clash for Android官网
 https://clashforandroid.org/
 
