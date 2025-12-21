@@ -4,7 +4,8 @@ https://clashforandroid.org/
 免费机场公益机场合集.md
 https://github.com/ptshu/free/blob/gh-pages/免费机场公益机场合集.md
 
-ikuuu 50G永久，直连
+ikuuu 50G永久免费，直连，免费版只有日本节点
+
 https://ikuuu.de/
 
 免费高速节点free.datiya.com
