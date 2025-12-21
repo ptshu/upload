@@ -12,3 +12,6 @@ https://clashforandroid.org/
 https://github.com/ptshu/free/blob/gh-pages/免费机场公益机场合集.md
 # 火种vpn，app，无法注册3domains香港域名
 http://74.211.97.18:55555/
+
+# 一键连加速器
+https://www.yijianlian168.com/
