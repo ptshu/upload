@@ -10,3 +10,5 @@ https://dl.clashforandroid.org/releases/latest/
 https://clashforandroid.org/
 # 免费机场公益机场合集.md
 https://github.com/ptshu/free/blob/gh-pages/免费机场公益机场合集.md
+# 火种vpn
+http://74.211.97.18:55555/
